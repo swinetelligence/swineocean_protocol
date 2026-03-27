@@ -1,0 +1,172 @@
+[
+  {
+    "name": "area/governance",
+    "color": "0E8A16",
+    "description": "Governance design, roles, decision rights, constitutional process"
+  },
+  {
+    "name": "area/research",
+    "color": "1D76DB",
+    "description": "Research questions, evidence review, literature mapping"
+  },
+  {
+    "name": "area/welfare",
+    "color": "5319E7",
+    "description": "Animal welfare, bioethics, stop conditions, oversight"
+  },
+  {
+    "name": "area/architecture",
+    "color": "0052CC",
+    "description": "Systems architecture, robotics, marine platforms, telemetry"
+  },
+  {
+    "name": "area/treasury",
+    "color": "FBCA04",
+    "description": "Treasury design, budgeting, grants, funding controls"
+  },
+  {
+    "name": "area/community",
+    "color": "C2E0C6",
+    "description": "Community ops, working groups, docs, moderation, contributor flow"
+  },
+  {
+    "name": "area/comms",
+    "color": "BFDADC",
+    "description": "Public copy, repo messaging, launch narrative, explainers"
+  },
+  {
+    "name": "area/legal",
+    "color": "D93F0B",
+    "description": "Legal exposure, regulatory mapping, disclaimers, external counsel questions"
+  },
+  {
+    "name": "area/risk",
+    "color": "E99695",
+    "description": "Risk register, objections, blockers, failure modes"
+  },
+  {
+    "name": "area/ops",
+    "color": "F9D0C4",
+    "description": "Repository operations, release hygiene, workflows, maintainership"
+  },
+  {
+    "name": "type/rfc",
+    "color": "5319E7",
+    "description": "Proposal for protocol-level change or clarification"
+  },
+  {
+    "name": "type/research",
+    "color": "1D76DB",
+    "description": "Research task or evidence-gathering task"
+  },
+  {
+    "name": "type/decision-record",
+    "color": "0052CC",
+    "description": "Architectural or governance decision record work"
+  },
+  {
+    "name": "type/policy",
+    "color": "0E8A16",
+    "description": "Policy drafting or policy revision task"
+  },
+  {
+    "name": "type/discussion-seed",
+    "color": "C5DEF5",
+    "description": "Seed topic intended to create structured discussion"
+  },
+  {
+    "name": "type/external-review",
+    "color": "B60205",
+    "description": "Task related to external expert review"
+  },
+  {
+    "name": "priority/p0",
+    "color": "B60205",
+    "description": "Critical bootstrap dependency"
+  },
+  {
+    "name": "priority/p1",
+    "color": "D93F0B",
+    "description": "High priority for first operating month"
+  },
+  {
+    "name": "priority/p2",
+    "color": "FBCA04",
+    "description": "Important but not blocking day-zero launch"
+  },
+  {
+    "name": "priority/p3",
+    "color": "CCCCCC",
+    "description": "Deferred or nice-to-have"
+  },
+  {
+    "name": "status/ready",
+    "color": "0E8A16",
+    "description": "Ready to pick up"
+  },
+  {
+    "name": "status/blocked",
+    "color": "B60205",
+    "description": "Cannot proceed until prerequisite is resolved"
+  },
+  {
+    "name": "status/needs-review",
+    "color": "FBCA04",
+    "description": "Waiting for review or sign-off"
+  },
+  {
+    "name": "status/needs-owner",
+    "color": "D4C5F9",
+    "description": "No clear owner assigned yet"
+  },
+  {
+    "name": "phase/m0-doctrine",
+    "color": "1D76DB",
+    "description": "Repository doctrine and claim discipline"
+  },
+  {
+    "name": "phase/m1-research-map",
+    "color": "0052CC",
+    "description": "Research map, evidence, risk register, system decomposition"
+  },
+  {
+    "name": "phase/m2-simulation",
+    "color": "5319E7",
+    "description": "Simulation-first architecture and scenario design"
+  },
+  {
+    "name": "phase/m3-governance-hardening",
+    "color": "0E8A16",
+    "description": "Governance hardening, maintainer roles, treasury constitution"
+  },
+  {
+    "name": "phase/m4-external-review",
+    "color": "FBCA04",
+    "description": "External expert review and challenge process"
+  },
+  {
+    "name": "phase/m5-pilot-decision",
+    "color": "D93F0B",
+    "description": "Any eventual pilot decision gate"
+  },
+  {
+    "name": "good-first-issue",
+    "color": "7057ff",
+    "description": "Small, well-scoped entry task for new contributors"
+  },
+  {
+    "name": "help-wanted",
+    "color": "008672",
+    "description": "Maintainers explicitly want community help here"
+  },
+  {
+    "name": "needs-evidence",
+    "color": "BFD4F2",
+    "description": "Claim or task needs stronger evidence support"
+  },
+  {
+    "name": "red-line",
+    "color": "000000",
+    "description": "Touches non-negotiable stop conditions or constitutional boundaries"
+  }
+]

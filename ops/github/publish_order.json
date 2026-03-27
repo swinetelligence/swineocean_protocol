@@ -1,0 +1,24 @@
+{
+  "repo_metadata": [
+    "repository name: swineocean-protocol",
+    "default branch: main",
+    "issues: enabled",
+    "discussions: enabled",
+    "wiki: disabled unless later needed",
+    "merge policy: squash merge by default"
+  ],
+  "step_order": [
+    "create repository and push base corpus",
+    "apply repository description and topics",
+    "create labels from ops/github/labels.json",
+    "create milestones from ops/github/milestones.json",
+    "open doctrine issues: 0001, 0004, 0010, 0012, 0013, 0016",
+    "open research-map issues: 0002, 0003, 0014, 0015",
+    "open simulation issues: 0006, 0018",
+    "open governance-hardening issues: 0005, 0007, 0008, 0011, 0017, 0019, 0020",
+    "open external-review issue: 0009",
+    "pin README, WHITEPAPER, POSTULATES and one objections/discussion thread",
+    "publish announcement pack",
+    "assign maintainers and set first monthly report date"
+  ]
+}

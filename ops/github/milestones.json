@@ -1,0 +1,32 @@
+[
+  {
+    "title": "M0 — Repository Doctrine",
+    "description": "Claim taxonomy, evidence grades, launch doctrine, scope boundaries, objections ledger.",
+    "due_on": "2026-04-10T23:59:59Z"
+  },
+  {
+    "title": "M1 — Research Map",
+    "description": "Claim inventory, evidence map, regulatory map, risk register expansion, working group backlogs.",
+    "due_on": "2026-05-08T23:59:59Z"
+  },
+  {
+    "title": "M2 — Simulation-First Baseline",
+    "description": "Scenario catalogue, telemetry model, digital twin assumptions, intervention timing model.",
+    "due_on": "2026-06-12T23:59:59Z"
+  },
+  {
+    "title": "M3 — Governance Hardening",
+    "description": "Maintainer roles, recusal practice, treasury bootstrap, reporting cadence, decision records.",
+    "due_on": "2026-07-10T23:59:59Z"
+  },
+  {
+    "title": "M4 — External Review Window",
+    "description": "External reviewers, critique incorporation, unresolved objections, go/no-go framing.",
+    "due_on": "2026-08-14T23:59:59Z"
+  },
+  {
+    "title": "M5 — Pilot Decision Gate",
+    "description": "Decision whether to remain simulation-only, continue standards work, pilot narrowly, or retire thesis.",
+    "due_on": "2026-09-18T23:59:59Z"
+  }
+]

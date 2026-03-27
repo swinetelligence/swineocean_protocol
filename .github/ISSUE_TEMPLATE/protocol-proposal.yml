@@ -1,0 +1,38 @@
+name: Protocol proposal
+about: Propose a protocol, policy, or governance change
+labels: ["type/rfc", "status/needs-review"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What change are you proposing?
+      placeholder: Describe the proposal in plain language.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why is this change needed?
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Boundaries and non-goals
+      description: What does this proposal not claim or not attempt to do?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks
+      description: What could go wrong if this proposal is accepted?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or references
+      description: Link evidence, RFCs, ADRs, issues, or external sources.
